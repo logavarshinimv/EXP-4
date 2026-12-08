@@ -1,8 +1,8 @@
 # EXPERIMENT NO. 4 – HALF WAVE AND FULL WAVE BRIDGE RECTIFIERS
 
-| **Name:** | | **Reg. No.:** | |
+| **Name:** |LOGAVARSHINI M V  | **Reg. No.:** | 26015014|
 |---|---|---|---|
-| **Date:** | | **Batch / Section:** | |
+| **Date:** | 08-12-2026| **Batch / Section:** | 26ODJ082|
 
 ---
 
